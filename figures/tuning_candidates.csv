@@ -1,0 +1,7 @@
+params,CV_RMSE,rank
+"{'model__min_samples_leaf': 40, 'model__max_iter': 80, 'model__max_depth': 6, 'model__learning_rate': 0.1}",0.8973392578892891,1
+"{'model__min_samples_leaf': 40, 'model__max_iter': 120, 'model__max_depth': 6, 'model__learning_rate': 0.1}",0.8973735305239489,2
+"{'model__min_samples_leaf': 40, 'model__max_iter': 120, 'model__max_depth': 12, 'model__learning_rate': 0.05}",0.8974010477433373,3
+"{'model__min_samples_leaf': 20, 'model__max_iter': 120, 'model__max_depth': 6, 'model__learning_rate': 0.1}",0.8983129245529172,4
+"{'model__min_samples_leaf': 20, 'model__max_iter': 80, 'model__max_depth': 12, 'model__learning_rate': 0.05}",0.9011667669201446,5
+"{'model__min_samples_leaf': 20, 'model__max_iter': 80, 'model__max_depth': 6, 'model__learning_rate': 0.05}",0.9018826693010823,6
